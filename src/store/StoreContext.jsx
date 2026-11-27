@@ -77,7 +77,7 @@ export function StoreProvider({ children }) {
       dispatch({ type: 'add', id, qty })
       setBump((b) => b + 1)
       const p = productById[id]
-      if (p) showToast(`${p.name} (${p.unit}) added to your cart`)
+      if (p) showToast(`${p.name} (${qty > 1 ? `${qty} × ` : ''}${p.unit}) added to your cart`)
     },
     [showToast],
   )

@@ -19,27 +19,22 @@ const us = (id, alt, by, page) => ({ provider: 'unsplash', id, alt, by, page, li
 const own = (local, alt, note) => ({ provider: 'local', local, alt, by: note, page: '', license: '' })
 
 export const IMAGES = {
-  // hero platters (Gaurav Kumar's mithai series — dark, warm, consistent)
-  goldTray: px(18488307, 'Indian sweets arranged on a golden tray', 'Gaurav Kumar', 'https://www.pexels.com/photo/traditional-indian-sweets-18488307/'),
+  // platters (Gaurav Kumar's mithai series)
   diyaTray: px(18488300, 'A festive tray of sweets with flowers and a lit diya', 'Gaurav Kumar', 'https://www.pexels.com/photo/traditional-indian-sweets-18488300/'),
   rosePlatter: px(18488311, 'Assorted sweets on a platter with rose petals', 'Gaurav Kumar', 'https://www.pexels.com/photo/traditional-indian-sweets-18488311/'),
 
-  // homepage slideshow — the shop's own photos (public/images/hero-slide-*)
-  heroSlide1: own('/images/hero-plate.webp', 'A brass plate on a banana leaf with laddus, kaju katli, barfi, peda and ariselu', "Shop's own photo"),
-  heroSlide2: own('/images/hero-kitchen.webp', 'A smiling cook in a hairnet ladling ghee into a kadai over the flame, beside a brass pot of ghee and stands of jalebi, laddus, gulab jamun and rasgulla', "Shop's own photo"),
-  heroSlide3: own('/images/hero-boxes.webp', 'Raju Ghee Sweets boxes packed with jalebi, laddus, kaju katli, gulab jamun and barfi, beside boxes of boondi, chakli, mixture, ribbon pakodi, ariselu and bobbatlu', "Shop's own photo"),
-
-  // Our Story section — the shop's own photo, cleaned and enlarged (public/images/story-giftbox.webp)
+  // the gold Raju gift box: fallback for the video band
   storyGiftBox: own('/images/story-giftbox.webp', 'An open gold Raju Ghee Sweets gift box with kaju katli, laddus and dry-fruit sweets on a banana leaf, beside lit diyas and almonds', "Shop's own photo"),
 
-  // bulk-order section — the shop's own photo, cut to its gold arch (public/images/bulk-gift*.webp)
+  // gifting photo (Luxury Gifting) and the bulk-order photo (hidden on the homepage)
+  giftIvoryBox: {
+    ...own('/images/gift-ivory-box.webp', 'An ivory gift box with a gold ribbon, opened on a brass plate to show kaju katli, motichoor laddus and barfi, beside a lit diya and jasmine', 'Supplied by the shop'),
+    srcSet: '/images/gift-ivory-box-900.webp 900w, /images/gift-ivory-box.webp 1672w',
+  },
   bulkGift: own('/images/bulk-gift.webp', 'A brass plate of laddus, kaju katli, barfi, peda and ariselu in front of a maroon gift box with a gold ribbon, framed in a gold arch', "Shop's own photo"),
 
-  // hero (bright, festive — chosen per season in data/content.js)
-  heroLadduStand: px(8887021, 'Laddus stacked on a brass stand beside marigolds', 'Lara Jameson', 'https://www.pexels.com/photo/close-up-of-pastries-in-a-bowl-8887021/'),
+  // festive sweets
   heroWeddingServe: px(8887026, 'Hands in bridal bangles serving laddus beside a marigold garland', 'Lara Jameson', 'https://www.pexels.com/photo/close-up-of-woman-hands-with-jewelry-serving-sweets-8887026/'),
-  heroLadduPick: px(8887018, 'A hand lifting a laddu from a brass stand', 'Lara Jameson', 'https://www.pexels.com/photo/unrecognizable-woman-picking-up-sweet-ball-from-brass-cup-8887018/'),
-  heroBarfiStand: px(8887052, 'Barfi with almonds on a brass stand, flowers behind', 'Lara Jameson', 'https://www.pexels.com/photo/chunks-of-delicious-cheesecake-in-metallic-cup-8887052/'),
   heroAssorted: px(11484120, 'Rows of assorted Indian sweets with almonds and pistachios', 'Towfiqu barbhuiya', 'https://www.pexels.com/photo/pastries-in-close-up-shot-11484120/'),
 
   // sweets

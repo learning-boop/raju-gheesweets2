@@ -4,12 +4,8 @@ All stock photos are free for commercial use under the [Pexels License](https://
 
 | Photo | Photographer | Source |
 | --- | --- | --- |
-| Laddus stacked on a brass stand beside marigolds | Lara Jameson | [Pexels](https://www.pexels.com/photo/close-up-of-pastries-in-a-bowl-8887021/) |
 | Hands in bridal bangles serving laddus beside a marigold garland | Lara Jameson | [Pexels](https://www.pexels.com/photo/close-up-of-woman-hands-with-jewelry-serving-sweets-8887026/) |
-| A hand lifting a laddu from a brass stand | Lara Jameson | [Pexels](https://www.pexels.com/photo/unrecognizable-woman-picking-up-sweet-ball-from-brass-cup-8887018/) |
-| Barfi with almonds on a brass stand, flowers behind | Lara Jameson | [Pexels](https://www.pexels.com/photo/chunks-of-delicious-cheesecake-in-metallic-cup-8887052/) |
 | Rows of assorted Indian sweets with almonds and pistachios | Towfiqu barbhuiya | [Pexels](https://www.pexels.com/photo/pastries-in-close-up-shot-11484120/) |
-| Indian sweets arranged on a golden tray | Gaurav Kumar | [Pexels](https://www.pexels.com/photo/traditional-indian-sweets-18488307/) |
 | A festive tray of sweets with flowers and a lit diya | Gaurav Kumar | [Pexels](https://www.pexels.com/photo/traditional-indian-sweets-18488300/) |
 | Assorted sweets on a platter with rose petals | Gaurav Kumar | [Pexels](https://www.pexels.com/photo/traditional-indian-sweets-18488311/) |
 | Yellow ghee laddus on a clay plate | Jahra Tasfia Reza | [Pexels](https://www.pexels.com/photo/traditional-indian-sweet-ladoo-on-clay-plate-40000006/) |

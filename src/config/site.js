@@ -9,9 +9,6 @@ export const SITE = {
   location: 'Vijayatakies Centre, Vijayawada',
   address: 'Vijayatakies Centre, Arundalpet, Governor Peta, Vijayawada, Andhra Pradesh 520002',
   hours: 'Open every day · 9:00 AM – 10:00 PM',
-  // Homepage hero look: 'slides' (full-width photo slideshow) or 'arch'
-  // (light hero with an arched photo). Preview with ?hero=arch / ?hero=slides.
-  heroStyle: 'slides',
   // Used for the live "Open now" badge. 24-hour clock, shop's local time.
   openHours: { open: 9, close: 22, timeZone: 'Asia/Kolkata' },
 
@@ -30,6 +27,13 @@ export const SITE = {
   ],
 
   social: { facebook: '', instagram: '', youtube: '' },
+
+  // Links to legal pages. Each shows in the footer once it has a URL.
+  legal: [
+    { label: 'Privacy Policy', href: '' },
+    { label: 'Terms & Conditions', href: '' },
+    { label: 'Shipping & Returns', href: '' },
+  ],
 }
 
 export const telHref = `tel:${SITE.phone.replace(/[^\d+]/g, '')}`
